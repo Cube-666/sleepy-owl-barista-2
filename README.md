@@ -3,6 +3,8 @@
 [![make.fun bounty](https://make.fun/badge/u-anhtan7d123-brewed-to-perfection-a-sleepy-owl-ce6116db.svg)](https://make.fun/bounty/u-anhtan7d123-brewed-to-perfection-a-sleepy-owl-ce6116db?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-brewed-to-perfection-a-sleepy-owl-ce6116db)
 [![GitHub repo](https://img.shields.io/badge/GitHub-Cube--666%2Fsleepy--owl--barista--2-181717?logo=github)](https://github.com/Cube-666/sleepy-owl-barista-2)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![make.fun rank](https://make.fun/badge/u-anhtan7d123-brewed-to-perfection-a-sleepy-owl-ce6116db/Cube-666/sleepy-owl-barista-2/rank.svg)](https://make.fun/bounty/u-anhtan7d123-brewed-to-perfection-a-sleepy-owl-ce6116db)
+[![make.fun reward](https://make.fun/badge/u-anhtan7d123-brewed-to-perfection-a-sleepy-owl-ce6116db/Cube-666/sleepy-owl-barista-2/reward.svg)](https://make.fun/bounty/u-anhtan7d123-brewed-to-perfection-a-sleepy-owl-ce6116db)
 
 One picture of a tiny, sleepy owl barista in a cozy morning cafe apron —
 one eye half-shut under a heavy lid, feathers ruffled, a stray "z"
